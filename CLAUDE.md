@@ -6,7 +6,7 @@ O código do produto fica em outro repositório (`OpenLadder-App/openladder`, pr
 - **Repositório público**: nada de segredos, chaves ou material interno.
 - **Um branch, dois destinos**: `main` vai para openladder.app (Cloudflare) e openladder-app.github.io (Pages).
   Não use caminhos que dependam do domínio; mantenha `base` na raiz.
-- Os exemplos interativos são iframes de `https://editor-vibe.openladder.app/?logic=...` — a lógica vai codificada
+- Os exemplos interativos são iframes de `https://embedded.openladder.app/?logic=...` — a lógica vai codificada
   na URL. Para gerar novas URLs, use o gerador da versão embedded.
 - Mantenha o `<link rel="canonical">` apontando para `https://openladder.app/`.
 - Antes de terminar: `npm run lint` e `npm run build`.
